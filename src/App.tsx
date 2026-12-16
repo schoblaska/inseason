@@ -4,7 +4,6 @@ import Controls from "./components/Controls";
 import GithubBanner from "./components/GithubBanner";
 import Header from "./components/Header";
 import Crops from "./components/Crops";
-import Footer from "./components/Footer";
 
 import "./App.css";
 
@@ -29,7 +28,6 @@ function App() {
         />
       </div>
       <Crops crops={crops} search={search} />
-      <Footer />
     </div>
   );
 }
